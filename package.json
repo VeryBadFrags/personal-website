@@ -24,17 +24,17 @@
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
-    "astro": "7.4.2",
+    "astro": "7.4.13",
     "badge-maker": "^3.3.1",
-    "bootstrap": "^5.3.8",
-    "sass": "^1.106.1"
+    "bootstrap": "^5.3.9",
+    "sass": "^1.108.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@fullhuman/postcss-purgecss": "^9.1.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^0.14.1",
     "qrcode": "^1.5.4",
     "vitest": "^4.1.12"
