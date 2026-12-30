@@ -58,9 +58,9 @@ const linkIcon = icon(
       <div class="row row-cols-1 row-cols-md-2 row-cols-xxl-3 gy-5">
         {
           allGames
-            .filter((game: any) => !game.data.draft)
-            .sort((a: any, b: any) => a.data.sortOrder - b.data.sortOrder)
-            .map((game: any) => <GameCard game={game} />)
+            .filter((game) => !game.data.draft)
+            .sort((a, b) => a.data.sortOrder - b.data.sortOrder)
+            .map((game) => <GameCard game={game} />)
         }
       </div>
     </section>
